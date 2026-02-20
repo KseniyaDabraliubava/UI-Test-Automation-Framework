@@ -1,0 +1,13 @@
+{
+  "validUser": {
+    "email": "customer@practicesoftwaretesting.com",
+    "password": "welcome01"
+  },
+  "contactForm": {
+    "firstName": "Kseniya",
+    "lastName": "Spok",
+    "email": "spok@test.com",
+    "subject": "webmaster",
+    "message": "It contains more than 50 characters, It contains more than 50 characters"
+  }
+}
